@@ -1,0 +1,133 @@
+{
+  "services": [
+    {
+      "title": "Excel Data Cleaning & Formatting",
+      "text": "Messy exports, copy-pasted lists and merged files turned into one clean, consistent table you can trust.",
+      "items": [
+        "Remove duplicates, including fuzzy matches",
+        "Fix names, addresses, phone numbers and dates",
+        "Split and combine columns (names, addresses, ZIP)",
+        "Merge and deduplicate many lists into one",
+        "Professional formatting, ready to print or import"
+      ]
+    },
+    {
+      "title": "Excel Data Analysis",
+      "text": "Answers from your numbers: what sold, what changed, what's missing and where the money went.",
+      "items": [
+        "Pivot tables and summary reports",
+        "Reconciliations and data matching",
+        "Trends, forecasts and moving averages",
+        "Month, quarter and year comparisons"
+      ]
+    },
+    {
+      "title": "VBA Automation",
+      "text": "Repetitive work turned into a one-click macro, so a job that took a day takes a minute.",
+      "items": [
+        "Custom VBA macros and user forms",
+        "Automated weekly and monthly reports",
+        "Split, merge and create workbooks in bulk",
+        "Outlook emails sent straight from Excel"
+      ]
+    },
+    {
+      "title": "Excel Formulas",
+      "text": "Formulas that calculate correctly, survive new data and are easy for your team to follow.",
+      "items": [
+        "XLOOKUP, INDEX/MATCH and VLOOKUP",
+        "SUMIFS, COUNTIFS and conditional totals",
+        "Fixing #N/A, #REF! and wrong results",
+        "Calculators, trackers and templates"
+      ]
+    },
+    {
+      "title": "KPI Dashboards",
+      "text": "Clear dashboards that management can read in a minute and you can refresh in one click.",
+      "items": [
+        "Interactive Excel KPI dashboards",
+        "Charts, slicers and timelines",
+        "Sales, finance, HR and operations reports",
+        "Power Query refresh from raw exports"
+      ]
+    },
+    {
+      "title": "Conversion of Fixed-Width Text Files to Excel",
+      "text": "Large fixed-width and delimited text exports split into proper Excel columns, even when Excel can't open the file.",
+      "items": [
+        "Fields cut by start position and length",
+        "Implied decimals, signs and dates handled",
+        "Files with millions of rows split across sheets",
+        "Totals checked against the source"
+      ]
+    },
+    {
+      "title": "Conversion of PDF Files to Excel",
+      "text": "Tables and text locked in PDFs turned into structured, checked spreadsheets.",
+      "items": [
+        "Text PDFs and scanned PDFs",
+        "Statements, price lists and catalogues",
+        "Hundreds of PDFs combined into one file",
+        "Formulas rebuilt so the numbers stay live"
+      ]
+    },
+    {
+      "title": "Data Entry",
+      "text": "Accurate typing and copying of data from any source into Excel, Google Sheets or your template.",
+      "items": [
+        "Data entry from PDFs, images and scans",
+        "Web research and list building",
+        "Product and contact data entry",
+        "Double-checked for accuracy"
+      ]
+    },
+    {
+      "title": "MS Word",
+      "text": "Clean, consistent Word documents and templates that look professional and are easy to reuse.",
+      "items": [
+        "Document formatting and typing",
+        "Word templates with styles",
+        "Letters, forms and reports",
+        "Conversion between Word, PDF and Excel"
+      ]
+    },
+    {
+      "title": "Mail Merge",
+      "text": "Personalised letters, emails and certificates produced from your Excel list, correctly formatted every time.",
+      "items": [
+        "Mail merge letters and certificates",
+        "Salutations and greetings by gender or language",
+        "One PDF per record or one combined file",
+        "Email merge through Outlook"
+      ]
+    },
+    {
+      "title": "Labels Printing",
+      "text": "Mailing labels and envelopes printed from your address list, aligned to the sheet the first time.",
+      "items": [
+        "Avery and other label sheet sizes",
+        "Address labels from Excel lists",
+        "Windowed envelopes and address blocks",
+        "Print-ready PDF for your printer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Tell me the problem",
+      "text": "Send a message on WhatsApp with a short description and, if you can, a sample file."
+    },
+    {
+      "title": "Get a clear quote",
+      "text": "I review the file and reply with what I will deliver, the price and the delivery time."
+    },
+    {
+      "title": "I build and test",
+      "text": "You get progress updates, and the solution is tested on your real data before delivery."
+    },
+    {
+      "title": "Delivery and support",
+      "text": "You receive the finished files with simple instructions, plus revisions if anything needs adjusting."
+    }
+  ]
+}

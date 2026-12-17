@@ -1,0 +1,92 @@
+# Admin editor settings. Every save becomes a commit on GitHub and Vercel rebuilds the site.
+backend:
+  name: github
+  repo: waheed1072/exceldatacleaning.com
+  branch: main
+  base_url: https://www.exceldatacleaning.com
+  auth_endpoint: api/auth
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}” (admin)"
+    update: "Update {{collection}} “{{slug}}” (admin)"
+    delete: "Delete {{collection}} “{{slug}}” (admin)"
+    uploadMedia: "Upload “{{path}}” (admin)"
+    deleteMedia: "Delete “{{path}}” (admin)"
+
+site_url: https://www.exceldatacleaning.com
+display_url: https://www.exceldatacleaning.com
+logo_url: /favicon.svg
+
+media_folder: public/images/blog
+public_folder: /images/blog
+
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    folder: content/posts
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    summary: "{{title}} · {{category}} · {{date}}"
+    sortable_fields: [date, title, category]
+    preview_path: "blog/{{slug}}/"
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: description, label: Description, widget: text, hint: "One or two sentences shown in Google and on the blog page." }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - name: category
+        label: Category
+        widget: select
+        options: [Excel, Data Cleaning, VBA, Dashboards, Mail Merge, Data Entry, Tools]
+        hint: "Each category gets its own page on the blog."
+      - { name: affiliate, label: "Contains affiliate links", widget: boolean, default: false, required: false, hint: "Shows the affiliate disclosure box at the top of the post." }
+      - { name: draft, label: "Draft (hide from the website)", widget: boolean, default: false, required: false, hint: "Switch on to save a post without publishing it yet." }
+      - { name: body, label: Article, widget: markdown }
+
+  - name: settings
+    label: Site settings
+    files:
+      - name: settings
+        label: Your details, counts and links
+        file: content/settings.json
+        fields:
+          - { name: name, label: Your name, widget: string }
+          - { name: title, label: "Site title (browser tab and Google)", widget: string }
+          - { name: description, label: "Site description (Google)", widget: text }
+          - { name: whatsapp, label: "WhatsApp number (digits only, with country code)", widget: string, pattern: ["^[0-9]+$", "Digits only, e.g. 923001234567"] }
+          - { name: email, label: Email, widget: string }
+          - { name: fiverr, label: "Fiverr profile URL", widget: string, required: false }
+          - { name: upwork, label: "Upwork profile URL", widget: string, required: false }
+          - { name: linkedin, label: "LinkedIn profile URL", widget: string, required: false }
+          - { name: mainSite, label: "Main website for More Services (waheedfreelancer.com)", widget: string }
+          - { name: country, label: Country, widget: string }
+          - { name: yearsExperience, label: "Years of experience (e.g. 20+)", widget: string }
+          - { name: projects, label: "Projects delivered (e.g. 1,100+)", widget: string }
+          - { name: amazonAssociate, label: "Amazon Associate", widget: boolean, required: false, hint: "Switch on once you join Amazon Associates. Adds the required statement." }
+          - { name: legalUpdated, label: "Legal pages last updated (e.g. 19 November 2026)", widget: string }
+
+  - name: home
+    label: Services & steps
+    files:
+      - name: home
+        label: Services and "How working together goes"
+        file: content/home.json
+        fields:
+          - name: services
+            label: Services
+            label_singular: Service
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Short description, widget: text }
+              - { name: items, label: Bullet points, label_singular: Bullet point, widget: list, field: { name: item, label: Bullet point, widget: string } }
+          - name: steps
+            label: Steps
+            label_singular: Step
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
