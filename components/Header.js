@@ -10,7 +10,7 @@ export const navItems = [
 ];
 
 export function BrandMark() {
-  // Logo: the same "W" with an Excel-style fill handle as waheedfreelancer.com, in this site's navy and amber.
+  // Logo: the same "W" with an Excel-style fill handle as waheedfreelancer.com, in this site's blue and amber.
   return (
     <svg className="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
       <defs>
@@ -19,7 +19,7 @@ export function BrandMark() {
           <rect x="26.4" y="26.4" width="13.2" height="13.2" rx="3.3" fill="#000" />
         </mask>
       </defs>
-      <rect className="bm-tile" x="1" y="1" width="33" height="33" rx="7" fill="#0d1b33" mask="url(#edc-logo-cut)" />
+      <rect className="bm-tile" x="1" y="1" width="33" height="33" rx="7" fill="#2f5bff" mask="url(#edc-logo-cut)" />
       <path d="M8.5 11 L13.6 25.5 L17.5 15.5 L21.4 25.5 L26.5 11" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
       <rect x="28.6" y="28.6" width="8.8" height="8.8" rx="2" fill="#ffb627" />
     </svg>

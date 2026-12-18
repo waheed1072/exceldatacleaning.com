@@ -403,7 +403,6 @@ section { padding: 96px 0; }
 .foot-grid ul { list-style: none; padding: 0; margin: 0; }
 .foot-grid li { padding: 4px 0; }
 .site-footer .brand { color: var(--white); margin-bottom: 16px; }
-.site-footer .bm-tile { fill: var(--blue); }
 .site-footer .brand small { color: #7f91b8; }
 .foot-more { display: inline-flex; margin-top: 8px; padding: 9px 16px; border: 1.5px dashed #4a5f8d; border-radius: 999px; color: var(--amber) !important; font-weight: 600; }
 .foot-more:hover { border-style: solid; border-color: var(--amber); text-decoration: none !important; }
@@ -416,7 +415,7 @@ section { padding: 96px 0; }
 }
 
 /* Project cards and pages */
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.sr-only { position: absolute; left: 0; top: 0; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .pgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .pcard { display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease; position: relative; }
 .pcard:hover { box-shadow: 0 22px 44px -24px rgba(12,20,36,.35); transform: translateY(-3px); border-color: #c4cde0; }
@@ -484,7 +483,7 @@ section { padding: 96px 0; }
 
 /* Contact form */
 .contact-form-wrap { margin-top: 56px; }
-.contact-form { max-width: 660px; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); padding: 34px; display: grid; gap: 18px; }
+.contact-form { position: relative; max-width: 660px; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); padding: 34px; display: grid; gap: 18px; }
 .contact-form h3 { margin: 0; }
 .contact-form label { display: grid; gap: 6px; font-weight: 600; }
 .contact-form input, .contact-form textarea { font: inherit; font-weight: 400; padding: 11px 14px; border: 1px solid #c4cde0; border-radius: 10px; background: #fafbfd; color: var(--ink); width: 100%; }
