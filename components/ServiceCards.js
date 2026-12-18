@@ -13,6 +13,8 @@ const kinds = [
   { key: "word", id: "ms-word", d: "M4 4h16v16H4zM8 8l1.5 8 2.5-6 2.5 6L16 8" },
   { key: "merge", id: "mail-merge", d: "M3 6h18v12H3zM3 7l9 6 9-6" },
   { key: "label", id: "labels", d: "M20 12l-8 8-9-9V3h8zM7.5 7.5h.01" },
+  { key: "tutor", id: "excel-tutoring", d: "M3 7h12v10H3zM15 10.5l6-3.5v10l-6-3.5" },
+  { key: "student", id: "student-guidance", d: "M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v6" },
 ];
 export const kindOf = (title) => kinds.find((k) => title.toLowerCase().includes(k.key)) || { id: title.toLowerCase().replace(/[^a-z0-9]+/g, "-"), d: "M4 4h16v16H4z" };
 
@@ -55,6 +57,24 @@ export function ServiceCards({ services, full = false }) {
         </div>
         <span className="arrow-link" style={{ color: "var(--blue-deep)" }}>Visit waheedfreelancer.com</span>
       </a>
+    </div>
+  );
+}
+
+export function LearnCards({ items }) {
+  return (
+    <div className="learn-grid">
+      {items.map((s) => {
+        const k = kindOf(s.title);
+        return (
+          <div className="service learn" key={s.title} id={k.id}>
+            <div className="ico"><Icon d={k.d} /></div>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+            <ul>{s.items.map((it) => <li key={it}>{it}</li>)}</ul>
+          </div>
+        );
+      })}
     </div>
   );
 }

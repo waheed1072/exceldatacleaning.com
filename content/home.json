@@ -112,6 +112,28 @@
       ]
     }
   ],
+  "learning": [
+    {
+      "title": "Excel Tutoring via Video Call (Zoom, Google Meet etc.)",
+      "text": "One-to-one Excel lessons over Zoom, Google Meet, Microsoft Teams or Skype, at your own pace. Where possible we work on your own spreadsheets, so you learn what you actually need.",
+      "items": [
+        "Beginner to advanced: formulas, pivot tables and charts",
+        "Power Query, dashboards and VBA basics",
+        "Help with a real spreadsheet from your job",
+        "Times arranged to suit your time zone"
+      ]
+    },
+    {
+      "title": "Guidance for Students on Excel-Related Educational Assignments",
+      "text": "Step-by-step guidance for students with Excel tasks in business, accounting, finance and statistics courses. I explain the method so you understand it and can complete the work yourself.",
+      "items": [
+        "The formulas and functions a task needs, explained",
+        "Pivot tables, charts and data analysis concepts",
+        "Checking your work and finding mistakes",
+        "Practice examples to learn from"
+      ]
+    }
+  ],
   "steps": [
     {
       "title": "Tell me the problem",
