@@ -10,16 +10,18 @@ export const navItems = [
 ];
 
 export function BrandMark() {
-  // Logo: a navy sheet with a clean column of rows and an amber selected cell with its fill handle.
+  // Logo: the same "W" with an Excel-style fill handle as waheedfreelancer.com, in this site's navy and amber.
   return (
     <svg className="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
-      <rect x="1" y="1" width="38" height="38" rx="10" fill="#0d1b33" />
-      <rect x="8" y="9" width="24" height="4" rx="2" fill="#2f5bff" />
-      <rect x="8" y="16" width="14" height="3" rx="1.5" fill="#8ea6ff" />
-      <rect x="8" y="22" width="18" height="3" rx="1.5" fill="#8ea6ff" />
-      <rect x="8" y="28" width="10" height="3" rx="1.5" fill="#8ea6ff" />
-      <rect x="23" y="20" width="10" height="10" rx="2" fill="none" stroke="#ffb627" strokeWidth="2.4" />
-      <rect x="30.5" y="27.5" width="5" height="5" rx="1" fill="#ffb627" stroke="#0d1b33" strokeWidth="1.4" />
+      <defs>
+        <mask id="edc-logo-cut">
+          <rect width="40" height="40" fill="#fff" />
+          <rect x="26.4" y="26.4" width="13.2" height="13.2" rx="3.3" fill="#000" />
+        </mask>
+      </defs>
+      <rect className="bm-tile" x="1" y="1" width="33" height="33" rx="7" fill="#0d1b33" mask="url(#edc-logo-cut)" />
+      <path d="M8.5 11 L13.6 25.5 L17.5 15.5 L21.4 25.5 L26.5 11" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="28.6" y="28.6" width="8.8" height="8.8" rx="2" fill="#ffb627" />
     </svg>
   );
 }

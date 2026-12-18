@@ -403,6 +403,7 @@ section { padding: 96px 0; }
 .foot-grid ul { list-style: none; padding: 0; margin: 0; }
 .foot-grid li { padding: 4px 0; }
 .site-footer .brand { color: var(--white); margin-bottom: 16px; }
+.site-footer .bm-tile { fill: var(--blue); }
 .site-footer .brand small { color: #7f91b8; }
 .foot-more { display: inline-flex; margin-top: 8px; padding: 9px 16px; border: 1.5px dashed #4a5f8d; border-radius: 999px; color: var(--amber) !important; font-weight: 600; }
 .foot-more:hover { border-style: solid; border-color: var(--amber); text-decoration: none !important; }
