@@ -348,7 +348,7 @@ section { padding: 96px 0; }
 
 .author-box { display: flex; gap: 18px; align-items: flex-start; margin: 56px 0 0; padding: 24px; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); max-width: 700px; }
 .author-box p { margin: 0 0 10px; color: var(--muted); }
-.avatar { flex: none; width: 56px; height: 56px; border-radius: 14px; background: var(--blue); color: var(--white); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1.2rem; }
+.avatar { flex: none; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; background: var(--blue-wash); border: 3px solid var(--white); box-shadow: 0 0 0 2px var(--blue), 0 8px 18px -10px rgba(12,20,36,.5); }
 
 /* CTA band */
 .cta-band { padding: 0 0 96px; }
