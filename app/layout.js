@@ -12,10 +12,38 @@ export const metadata = {
   alternates: { canonical: "/" },
 };
 
+// Tells search engines that both websites belong to the same person (Waheed Arshad).
+const personLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.waheedfreelancer.com/#person",
+      name: "Waheed Arshad",
+      alternateName: ["Waheed Freelancer", "Waheed Arshad Freelancer"],
+      jobTitle: "Freelance Excel, VBA and Automation Expert",
+      url: "https://www.waheedfreelancer.com/",
+      image: "https://www.exceldatacleaning.com/images/waheed-arshad.webp",
+      address: { "@type": "PostalAddress", addressCountry: "PK" },
+      knowsAbout: ["Microsoft Excel", "VBA", "Data cleaning", "Power Query", "KPI dashboards", "Mail merge", "PDF to Excel", "n8n automation"],
+      sameAs: ["https://www.waheedfreelancer.com/", "https://www.exceldatacleaning.com/", "https://www.linkedin.com/in/waheed1072/"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      url: `${site.url}/`,
+      name: "ExcelDataCleaning.com",
+      alternateName: ["Excel Data Cleaning by Waheed Arshad"],
+      publisher: { "@id": "https://www.waheedfreelancer.com/#person" },
+    },
+  ],
+};
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <script type="application/ld+json" id="person-jsonld" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
