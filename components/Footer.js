@@ -19,6 +19,8 @@ export default function Footer() {
             <h3>Services</h3>
             <ul>
               {services.map((x) => <li key={x.title}><Link href={`/services/#${kindOf(x.title).id}`}>{x.title}</Link></li>)}
+              <li><Link href="/services/#excel-tutoring">Excel Tutoring</Link></li>
+              <li><Link href="/services/#student-guidance">Excel Assignment Guidance</Link></li>
             </ul>
           </div>
           <div>
