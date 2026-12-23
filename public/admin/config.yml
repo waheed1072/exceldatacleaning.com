@@ -100,3 +100,17 @@ collections:
             fields:
               - { name: title, label: Title, widget: string }
               - { name: text, label: Text, widget: text }
+
+  - name: chatbot
+    label: Chat assistant
+    files:
+      - name: knowledge
+        label: What the chat assistant knows
+        file: content/chatbot-knowledge.md
+        format: frontmatter
+        fields:
+          - { name: title, label: Title, widget: hidden, default: "Chatbot knowledge" }
+          - name: body
+            label: Information for the assistant
+            widget: markdown
+            hint: "The assistant answers only from this text plus the rest of the website, so write only what you are happy to share. Start each topic with a '## ' heading. Useful topics to add: '## Prices', '## Delivery time', '## Payment methods', '## Working hours and response time', '## Languages'. After saving, Vercel rebuilds and the assistant uses the new text within 1-2 minutes."

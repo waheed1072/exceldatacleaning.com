@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
+    "predev": "node scripts/build-knowledge.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/build-knowledge.mjs",
     "build": "next build",
     "start": "next start"
   },

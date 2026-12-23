@@ -15,6 +15,9 @@ export default function Page() {
       <p><strong>Fonts.</strong> This site loads fonts from Google Fonts. Your browser connects to Google&apos;s servers to download them, which shares your IP address with Google.</p>
       <p><strong>Analytics.</strong> If I add an analytics tool in the future (for example Google Analytics or Vercel Analytics), it will collect anonymous usage statistics such as pages visited and time on site. This policy will be updated to name the tool.</p>
 
+      <h2>Chat assistant</h2>
+      <p>The chat assistant on this website answers questions using the information published here. When you send a message, your question is processed by Google&apos;s Gemini AI service to write the answer, under Google&apos;s terms and privacy policy. Please don&apos;t enter passwords, payment details or other confidential information in the chat. Chat messages are not stored on this website, and the conversation is cleared when you close your browser tab.</p>
+
       <h2>Affiliate links</h2>
       <p>Some blog articles contain affiliate links. When you click one, the partner&apos;s website may set cookies or use similar technology to record that you came from this site, so that I can receive a commission if you make a purchase. Those partners handle that data under their own privacy policies. See the <a href="/affiliate-disclosure/">affiliate disclosure</a> and <a href="/cookie-policy/">cookie policy</a>.</p>
 
