@@ -11,6 +11,8 @@ Excel data cleaning is the work of finding and fixing those problems before they
 
 You can follow along with the [free practice workbook](/downloads/excel-data-cleaning-practice.xlsx). It has a small messy order list, the formulas from this article and a checklist you can fill in for your own files. All the names in it are invented.
 
+New to Excel? Read [Excel basics](/blog/excel-basics-workbooks-worksheets-cells-ranges/) first.
+
 **In this article**
 
 1. [Before you start: back up and understand the data](#before-you-start-back-up-and-understand-the-data)
