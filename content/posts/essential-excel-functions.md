@@ -233,7 +233,7 @@ This looks for E2 in the first column of `A2:C6` and returns the value from the 
 
 `VLOOKUP` also can't return a column to the left of the one it searches. `XLOOKUP` can, and exact match is its default.
 
-If you're going to copy either formula down, lock the ranges so they don't move: `=XLOOKUP(E2,$A$2:$A$6,$C$2:$C$6,"Not found")`. Select the range inside the formula and press `F4` to add the dollar signs.
+If you're going to copy either formula down, lock the ranges so they don't move: `=XLOOKUP(E2,$A$2:$A$6,$C$2:$C$6,"Not found")`. Select the range inside the formula and press `F4` to add the [dollar signs](/blog/excel-cell-references-relative-absolute-mixed/).
 
 When a lookup can't find a code you can see in the list, look for an extra space. `LEN` and `TRIM` from the text section will find it and fix it.
 
