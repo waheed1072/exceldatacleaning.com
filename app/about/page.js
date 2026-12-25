@@ -23,7 +23,7 @@ export default function About() {
               dashboards that do not reconcile.
             </p>
             <p>
-              Today, I work as a full-time freelancer through Fiverr and Upwork, as well as directly with clients. I have
+              Today, I work as a full-time freelancer through Fiverr, as well as directly with clients. I have
               delivered more than {site.projects.replace("+", "")} projects for businesses in the United States, Canada,
               the United Kingdom, Germany, Austria, France, Spain, Sweden, Turkey, China, India, Malaysia, Indonesia,
               Australia and many other countries, ranging from sole traders to large sales teams.
