@@ -184,7 +184,7 @@ The column is too narrow for the number or date. Double-click the line between t
 
 ### What should I learn after the basics?
 
-Start with sorting, filtering and tables, then a few functions such as `SUM`, `IF` and `XLOOKUP`. My article on [Excel in office work](/blog/excel-in-office-work/) lists the features I'd learn first.
+Start with sorting, filtering and tables, then a few [essential Excel functions](/blog/essential-excel-functions/) such as `SUM`, `IF` and `XLOOKUP`. My article on [Excel in office work](/blog/excel-in-office-work/) lists the features I'd learn first.
 
 ## Practise on a real list
 
