@@ -71,7 +71,7 @@ export default async function PostPage({ params }) {
           <aside className="author-box">
             <img className="avatar" src="/images/waheed-arshad.webp" alt={`Photo of ${site.name}`} width="72" height="72" loading="lazy" />
             <div>
-              <p><strong style={{ color: "var(--ink)" }}>Written by {site.name}</strong>, Excel data cleaning and automation specialist with {site.projects} client projects delivered.</p>
+              <p><strong style={{ color: "var(--ink)" }}>Written by {site.name}</strong>, Excel &amp; Automation Specialist with {site.projects} client projects delivered.</p>
               <a href={waLink("Hi Waheed, I read your blog post and need help with")} target="_blank" rel="noopener">Need this done for you? Message me on WhatsApp.</a>
             </div>
           </aside>
