@@ -383,6 +383,8 @@ section { padding: 96px 0; }
 .product-box .btn { grid-column: 2; grid-row: 1 / span 2; color: var(--white); text-decoration: none; }
 @media (max-width: 560px) { .product-box { grid-template-columns: 1fr; } .product-box .btn { grid-column: 1; grid-row: auto; justify-self: start; } }
 
+.article-note { max-width: 700px; margin: 40px 0 0; padding-top: 18px; border-top: 1px solid var(--line, #d5dae3); font-size: 14.5px; line-height: 1.6; }
+.article-note a { text-decoration: underline; }
 .author-box { display: flex; gap: 18px; align-items: flex-start; margin: 56px 0 0; padding: 24px; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); max-width: 700px; }
 .author-box p { margin: 0 0 10px; color: var(--muted); }
 .avatar { flex: none; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; background: var(--blue-wash); border: 3px solid var(--white); box-shadow: 0 0 0 2px var(--blue), 0 8px 18px -10px rgba(12,20,36,.5); }

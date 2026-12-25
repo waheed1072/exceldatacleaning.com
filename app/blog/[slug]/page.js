@@ -62,6 +62,12 @@ export default async function PostPage({ params }) {
             </aside>
           )}
           <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
+          <p className="article-note">
+            <strong>Disclaimer:</strong> This article is for informational and educational purposes only. Information may
+            contain errors or become outdated. Always verify information and test formulas, macros, code, and procedures in
+            a safe environment before applying them. Found an error? <Link href="/contact/">Let me know</Link>.{" "}
+            <Link href="/disclaimer/">Read the full disclaimer</Link>.
+          </p>
           <aside className="author-box">
             <img className="avatar" src="/images/waheed-arshad.webp" alt={`Photo of ${site.name}`} width="72" height="72" loading="lazy" />
             <div>

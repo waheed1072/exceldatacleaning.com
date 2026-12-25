@@ -16,7 +16,7 @@ export default function Page() {
       <p>Don&apos;t use this website in any way that is unlawful, harmful, or that interferes with its operation, including scraping it at scale or attempting to gain unauthorised access.</p>
 
       <h2>Freelance services</h2>
-      <p>Paid work is agreed separately, either through a freelance platform (such as Fiverr or Upwork), whose terms then apply, or through a direct written agreement covering scope, price and delivery.</p>
+      <p>Paid work is agreed separately, either through a freelance platform (such as Fiverr), whose terms then apply, or through a direct written agreement covering scope, price and delivery.</p>
 
       <h2>No warranty</h2>
       <p>This website and its content are provided &ldquo;as is&rdquo; without warranties of any kind. See the <a href="/disclaimer/">disclaimer</a>.</p>
