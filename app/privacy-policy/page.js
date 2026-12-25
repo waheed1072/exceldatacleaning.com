@@ -7,7 +7,7 @@ export default function Page() {
   return (
     <LegalPage title="Privacy policy" intro="What information this website collects, why, and what you can do about it.">
       <h2>Who runs this website</h2>
-      <p>This website, {site.url.replace("https://", "")}, is run by {site.name}, a freelance Excel &amp; Automation Specialist based in {site.country}. In this policy, &ldquo;I&rdquo;, &ldquo;me&rdquo; and &ldquo;my&rdquo; refer to {site.name}.</p>
+      <p>This website, {site.url.replace("https://", "")}, is run by {site.name}, a freelance Excel &amp; AI Automation Specialist based in {site.country}. In this policy, &ldquo;I&rdquo;, &ldquo;me&rdquo; and &ldquo;my&rdquo; refer to {site.name}.</p>
 
       <h2>Information I collect</h2>
       <p><strong>Information you send me.</strong> If you contact me through WhatsApp, email or a freelance platform, I receive the details you choose to share, such as your name, phone number, email address, message and any files you send. I use this only to reply to you and to deliver the work you ask for.</p>
