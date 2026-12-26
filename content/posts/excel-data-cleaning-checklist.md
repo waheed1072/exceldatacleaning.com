@@ -169,7 +169,7 @@ The key column won't always be complete. On [one CRM project](/projects/crm-deal
 
 If you only need a list of the different values, `=UNIQUE(G2:G500)` gives you one in Excel 2021 and later.
 
-None of these tools will match `Jon Smith, 12 Oak St` with `John Smith, 12 Oak Street`. For near-duplicates like that, sort by another field such as email or phone and compare the neighbours, or use fuzzy matching in Power Query.
+None of these tools will match `Jon Smith, 12 Oak St` with `John Smith, 12 Oak Street`. For near-duplicates like that, sort by another field such as email or phone and compare the neighbours, or use fuzzy matching in Power Query. My guide to [removing duplicates in Excel](/blog/remove-duplicates-in-excel/#near-duplicates-and-fuzzy-matching) shows the steps.
 
 ## Standardise categories and spellings
 
