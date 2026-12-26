@@ -82,7 +82,7 @@ Data copied from websites often contains a non-breaking space, character 160, an
 
 One catch with `CLEAN`: it deletes a line break without putting a space in its place, so an address on two lines becomes `12 Oak StreetAustin`. When a cell has line breaks, replace them with a space before anything else: `SUBSTITUTE(A2,CHAR(10)," ")`.
 
-`PROPER` also needs checking by eye. It turns McDonald into Mcdonald and IBM into Ibm. For emails use `LOWER`, and for state codes use `UPPER`.
+`PROPER` also needs checking by eye. It turns McDonald into Mcdonald and IBM into Ibm. For emails use `LOWER`, and for state codes use `UPPER`. My guide to [Excel text functions](/blog/excel-text-functions-clean-data/#changing-case) has fixes for these names.
 
 If you'd rather not use formulas, Find & Replace (`Ctrl+H`) can fix double spaces. Type two spaces in the first box and one in the second, then click Replace All until Excel finds nothing more.
 
