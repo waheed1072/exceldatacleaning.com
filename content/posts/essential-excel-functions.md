@@ -231,7 +231,7 @@ This looks for E2 in the first column of `A2:C6` and returns the value from the 
 - **The last argument.** `FALSE` asks for an exact match. If you leave it out, Excel uses an approximate match, which expects a sorted list and can return the wrong price without any warning.
 - **The column number.** The 3 is typed in, so it doesn't change when someone inserts a column in the price list. `XLOOKUP` points at the price column itself, so it adjusts.
 
-`VLOOKUP` also can't return a column to the left of the one it searches. `XLOOKUP` can, and exact match is its default.
+`VLOOKUP` also can't return a column to the left of the one it searches. `XLOOKUP` can, and exact match is its default. I compare them, along with `INDEX` and `MATCH`, in [VLOOKUP vs XLOOKUP vs INDEX MATCH](/blog/vlookup-vs-xlookup-vs-index-match/).
 
 If you're going to copy either formula down, lock the ranges so they don't move: `=XLOOKUP(E2,$A$2:$A$6,$C$2:$C$6,"Not found")`. Select the range inside the formula and press `F4` to add the [dollar signs](/blog/excel-cell-references-relative-absolute-mixed/).
 
