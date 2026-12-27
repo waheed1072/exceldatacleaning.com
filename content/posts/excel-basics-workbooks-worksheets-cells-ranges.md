@@ -111,7 +111,7 @@ Every time you press Enter, Excel decides what kind of value you typed. Unless s
 | Date | 01/05/2026 | Right |
 | Logical | TRUE | Centre |
 
-Dates sit on the right because Excel stores them as numbers. It counts days, with January 1, 1900 as day 1. That's how it can subtract one date from another and tell you how many days are between them. If you type a date and see something like 46380, the cell is only formatted as a number. Press `Ctrl+1` and choose **Date**.
+Dates sit on the right because Excel stores them as numbers. It counts days, with January 1, 1900 as day 1. That's how it can subtract one date from another and tell you how many days are between them. If you type a date and see something like 46380, the cell is only formatted as a number. Press `Ctrl+1` and choose **Date**. My guide to [professional Excel formatting](/blog/professional-excel-formatting/) explains the other formats.
 
 A number on the left is a warning. Excel is probably treating it as text, often because it came from another system, and `SUM` will ignore it. Many of these cells also have a small green triangle in the corner.
 
