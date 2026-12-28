@@ -46,7 +46,7 @@ You don't need to know all of Excel. In my experience these cover most office wo
 1. Tables (Ctrl + T). Turning a range into a table gives you filters, banded rows and formulas that extend automatically when you add data. It's the single easiest upgrade to most spreadsheets.
 2. Sorting and filtering. Basic, but people still scroll through thousands of rows looking for something a filter would find in two seconds.
 3. `XLOOKUP` or `VLOOKUP`. Pulling a value from another list, such as a price for a product code or a department for an employee ID. `XLOOKUP` is available in Excel 2021 and Microsoft 365 and is easier to use than `VLOOKUP`.
-4. `SUMIFS` and `COUNTIFS`. Totals and counts with conditions, like sales for one region in one month.
+4. [`SUMIFS` and `COUNTIFS`](/blog/sumifs-countifs-averageifs-excel/). Totals and counts with conditions, like sales for one region in one month.
 5. Pivot tables. The fastest way to summarise a large list in different ways.
 6. Data validation. Drop-down lists and input rules that stop people typing "Lahore", "lahore" and "LHR" for the same city.
 7. Conditional formatting. Highlighting overdue dates, negative balances or duplicates so problems stand out.
