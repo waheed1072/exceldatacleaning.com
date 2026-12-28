@@ -119,7 +119,7 @@ To go the other way, for a mail merge address line for example, use `TEXTJOIN` (
 =TEXTJOIN(", ",TRUE,C2,D2,E2,F2)
 ```
 
-In older versions, `=C2&", "&D2&", "&E2&", "&F2` does the same job but doesn't skip the blanks.
+In older versions, `=C2&", "&D2&", "&E2&", "&F2` does the same job but doesn't skip the blanks. For middle names, titles and addresses with missing commas, see my guide to [splitting and combining columns](/blog/split-combine-columns-excel/).
 
 ## Fix numbers and dates stored as text
 
