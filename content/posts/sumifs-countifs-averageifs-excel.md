@@ -292,7 +292,7 @@ Then add a check. Compare the report total with the sum of the whole list:
 
 It should be 0.00. If someone adds a South region, or types "Esat", those sales won't be in any column and the check shows how much is missing. It also stops being zero when the list has orders outside your three months, so read it with the dates in mind.
 
-For the next quarter, change B1. If you'll keep adding orders, select the list and press `Ctrl+T` to make it a table before you write the formulas, so the ranges grow with it.
+For the next quarter, change B1. If you'll keep adding orders, select the list and press `Ctrl+T` to make it an [Excel table](/blog/excel-tables-guide/) before you write the formulas, so the ranges grow with it.
 
 I built the monthly page of a [health performance dashboard](/projects/health-performance-dashboard-with-monthly-kpis-and-charts/) this way. `AVERAGEIFS`, `COUNTIFS` and `SUMIFS` read the client's daily tracker, and each month fills in when there are entries for it.
 
