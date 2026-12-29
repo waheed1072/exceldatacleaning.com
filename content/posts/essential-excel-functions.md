@@ -206,7 +206,7 @@ You can combine them. `=DATE(YEAR(B2),MONTH(B2)+1,DAY(B2))` gives the same day o
 =EOMONTH(B2,-1)+1    11/01/2026    first day of this month
 ```
 
-If you see 46356 instead of 11/30/2026, the answer is right and only the format is missing. Press `Ctrl+1` and choose **Date**.
+If you see 46356 instead of 11/30/2026, the answer is right and only the format is missing. Press `Ctrl+1` and choose **Date**. My guide to [Excel dates and times](/blog/excel-dates-and-times/) covers working days, ages and text dates.
 
 ## Lookup functions
 
