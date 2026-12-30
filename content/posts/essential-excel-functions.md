@@ -102,7 +102,7 @@ Now look at row 5. Linda Green's amount is the word "Pending", and the formula g
 
 Now she gets "No bonus".
 
-`AND` is TRUE only when every test is true. `OR` is TRUE when at least one is. You'll mostly use them inside `IF`. Suppose employees take a training test in two parts, with the theory score in column B and the practical score in column C, and must get 60 in both:
+`AND` is TRUE only when every test is true. `OR` is TRUE when at least one is. You'll mostly use them inside `IF`. My [Excel IF function guide](/blog/excel-if-function-guide/) covers longer tests, grades and overdue dates. Suppose employees take a training test in two parts, with the theory score in column B and the practical score in column C, and must get 60 in both:
 
 ```
 =IF(AND(B2>=60,C2>=60),"Pass","Fail")
