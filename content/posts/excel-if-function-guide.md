@@ -322,7 +322,7 @@ No. `=IF(A2="yes",1,0)` gives 1 for yes, Yes and YES. For an exact comparison, u
 
 ### Can IF change the colour of a cell?
 
-No, a formula only returns a value. To colour cells by a rule, use conditional formatting, which accepts the same kind of tests.
+No, a formula only returns a value. To colour cells by a rule, use [conditional formatting](/blog/excel-conditional-formatting/), which accepts the same kind of tests.
 
 ## Test the limits first
 
