@@ -34,7 +34,7 @@ In the practice list, the orders are in rows 2 to 9 and the order totals are in 
 
 That's the main benefit, but you also get these:
 
-- **Filter buttons** on every column, without a trip to the Data tab.
+- **Filter buttons** on every column, without a trip to the Data tab. My guide to [sorting and filtering](/blog/excel-sorting-filtering/) shows what they can do.
 - **Banded rows** that stay in order when you sort, filter or delete.
 - **Headers that stay visible.** When you scroll down with a cell in the table selected, the column names replace the letters A, B, C.
 - **Formulas that fill themselves down**, including into new rows.
