@@ -210,7 +210,7 @@ Then look for what's still missing. Select the data, choose **Home > Conditional
 
 Keep a **Change Log** sheet too, with one line per step: what you changed, in which column and in how many rows. When you delete records, consider moving them to a separate sheet. On a [survey cleaning job](/projects/survey-data-cleaning-presentation-views-and-response-analysis/) I kept the duplicate and screened-out responses on a Removed sheet, so the client could see exactly what had been taken out.
 
-If people will keep typing into the file, add **Data > Data Validation**. A drop-down list for State and a date range for Order Date prevent most of the problems you've just fixed. Validation doesn't check values that are pasted in, though, so repeat the checks now and then.
+If people will keep typing into the file, add **Data > Data Validation**. A drop-down list for State and a date range for Order Date prevent most of the problems you've just fixed. I show how to set them up in my guide to [drop-down lists and data validation](/blog/excel-data-validation-drop-down-list/). Validation doesn't check values that are pasted in, though, so repeat the checks now and then.
 
 ![One-page data cleaning checklist](/images/blog/excel-data-cleaning-checklist-08.webp)
 
