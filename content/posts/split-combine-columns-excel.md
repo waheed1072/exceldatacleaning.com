@@ -77,7 +77,7 @@ The order number takes 4 characters, the name 14, the state 2 and the ZIP code 5
 
 Excel guesses some lines for you, usually where it sees spaces. Here it can't know that `1001John` is two fields, so check every line against the longest names in the preview.
 
-In step 3, click the ZIP column and choose **Text**, or 02108 becomes 2108. If there's a field you don't need, choose **Do not import column (skip)**.
+In step 3, click the ZIP column and choose **Text**, or 02108 becomes 2108. If there's a field you don't need, choose **Do not import column (skip)**. For a whole file with a record layout, amounts without a decimal point or more rows than Excel can hold, see [how to convert fixed-width text files to Excel](/blog/convert-fixed-width-text-file-to-excel/).
 
 If the same layout arrives often, formulas save you from drawing the lines each time:
 
