@@ -296,7 +296,7 @@ For the next quarter, change B1. If you'll keep adding orders, select the list a
 
 I built the monthly page of a [health performance dashboard](/projects/health-performance-dashboard-with-monthly-kpis-and-charts/) this way. `AVERAGEIFS`, `COUNTIFS` and `SUMIFS` read the client's daily tracker, and each month fills in when there are entries for it.
 
-A pivot table gives you the same numbers faster. Formulas are better when the layout has to stay the same every month, or when the figures feed other cells.
+A [pivot table](/blog/pivot-tables-for-beginners/) gives you the same numbers faster. Formulas are better when the layout has to stay the same every month, or when the figures feed other cells.
 
 ## SUMIFS in Excel: FAQ
 
