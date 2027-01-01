@@ -280,7 +280,7 @@
      ]
     }
    ],
-   "note": "To protect the client's data, customer last names, email addresses, phone numbers and house numbers are partially masked in the screenshots.",
+   "note": "To protect the client's data, customer names are replaced, phone numbers are masked, and email addresses and house numbers are partially masked in the screenshots.",
    "client": "United States",
    "tools": [
     "Microsoft Excel"
@@ -1005,7 +1005,7 @@
      ]
     }
    ],
-   "note": "Supervisor and user names and email addresses are partially masked in the screenshots.",
+   "note": "Agency names are replaced, and supervisor and user names and email addresses are masked in the screenshots.",
    "client": "United States",
    "tools": [
     "Microsoft Excel (VBA) and Outlook"
