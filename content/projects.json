@@ -414,7 +414,7 @@
      ]
     }
    ],
-   "note": "Customer names, emails, phone numbers, street addresses and IDs are masked in the screenshots.",
+   "note": "Customer names, emails, phone numbers, house numbers, postal codes and IDs are masked in the screenshots.",
    "client": "Canada",
    "tools": [
     "Microsoft Excel"
@@ -873,7 +873,7 @@
      ]
     }
    ],
-   "note": "Business names, addresses, phone numbers and e-mail addresses are masked in the screenshots.",
+   "note": "Business names are replaced, and street numbers, phone numbers and e-mail addresses are masked in the screenshots.",
    "client": "Canada",
    "tools": [
     "Microsoft Excel"
