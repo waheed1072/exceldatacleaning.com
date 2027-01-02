@@ -55,6 +55,8 @@ Two rows in this list are there to cause trouble. Mary Jones has no department, 
 
 The destination matters because Excel suggests the original cell, which means your source column gets replaced. If you point it at an empty area, you still have the original to compare with. It has to be on the same sheet, with enough empty columns to the right.
 
+If the text came from a PDF, a space is often the only separator, and my guide to [converting PDF to Excel](/blog/convert-pdf-to-excel/#copy-and-paste-when-it-is-enough) has formulas for that.
+
 For any separator that isn't in the list, tick **Other** and type it, for example `|`. To split at line breaks inside a cell, click in that box and press `Ctrl+J`. It will look empty, but the preview changes.
 
 One odd effect to know about: Excel remembers these settings until you close it. If text you paste later splits itself into columns, run Text to Columns on any filled cell, untick everything except **Tab**, and finish.
