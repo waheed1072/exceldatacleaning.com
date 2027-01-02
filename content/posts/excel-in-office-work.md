@@ -25,7 +25,7 @@ Managers rarely want to see 5,000 rows. They want totals by month, by region or 
 
 ### Charts
 
-A chart makes a trend obvious in a way a column of numbers never does. Most office charts are simple: sales by month, expenses by category, targets against actuals. A clean bar or line chart with a clear title is usually all a report needs.
+A chart makes a trend obvious in a way a column of numbers never does. Most office charts are simple: sales by month, expenses by category, targets against actuals. A clean bar or line chart with a clear title is usually all a report needs. My guide to [Excel charts](/blog/excel-charts-guide/) shows how to choose one and tidy it up.
 
 ### Cleaning and merging data
 
